@@ -22,7 +22,7 @@
     "typescript-eslint": "^8.70.0"
   },
   "overrides": {
-    "minimatch@^10": "^11.0.4"
+    "minimatch@^10": "^11.0.10"
   },
   "dependencies": {
     "@mozilla/readability": "^0.6.0",
